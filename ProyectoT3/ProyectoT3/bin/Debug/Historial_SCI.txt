@@ -1,0 +1,54 @@
+[REGISTRO - 11/06/2026 09:48:43]
+Piso 1 -> S1: 61°C | S2: 58°C
+Piso 2 -> S3: 37°C | S4: 0°C
+Piso 3 -> S5: 0°C
+ESTADO:  ¡ALERTA DE INCENDIO DETECTADA!
+----------------------------------------------------------
+[REGISTRO - 11/06/2026 09:48:45]
+Piso 1 -> S1: 0°C | S2: 0°C
+Piso 2 -> S3: 0°C | S4: 0°C
+Piso 3 -> S5: 0°C
+ESTADO: ✔️ Sistema Estable / Monitoreo Regular.
+----------------------------------------------------------
+[REGISTRO - 11/06/2026 09:49:12]
+Piso 1 -> S1: 28°C | S2: 61°C
+Piso 2 -> S3: 12°C | S4: 41°C
+Piso 3 -> S5: 0°C
+ESTADO:  ¡ALERTA DE INCENDIO DETECTADA!
+----------------------------------------------------------
+[REGISTRO - 11/06/2026 09:49:14]
+Piso 1 -> S1: 0°C | S2: 0°C
+Piso 2 -> S3: 0°C | S4: 0°C
+Piso 3 -> S5: 0°C
+ESTADO: ✔️ Sistema Estable / Monitoreo Regular.
+----------------------------------------------------------
+[REGISTRO - 11/06/2026 09:49:32]
+Piso 1 -> S1: 14°C | S2: 13°C
+Piso 2 -> S3: 25°C | S4: 60°C
+Piso 3 -> S5: 30°C
+ESTADO:  ¡ALERTA DE INCENDIO DETECTADA!
+----------------------------------------------------------
+[REGISTRO - 11/06/2026 09:49:48]
+Piso 1 -> S1: 0°C | S2: 0°C
+Piso 2 -> S3: 0°C | S4: 0°C
+Piso 3 -> S5: 0°C
+ESTADO: ✔️ Sistema Estable / Monitoreo Regular.
+----------------------------------------------------------
+[REGISTRO - 11/06/2026 09:50:02]
+Piso 1 -> S1: 26°C | S2: 64°C
+Piso 2 -> S3: 63°C | S4: 57°C
+Piso 3 -> S5: 28°C
+ESTADO:  ¡ALERTA DE INCENDIO DETECTADA!
+----------------------------------------------------------
+[REGISTRO - 11/06/2026 09:50:02]
+Piso 1 -> S1: 0°C | S2: 0°C
+Piso 2 -> S3: 0°C | S4: 0°C
+Piso 3 -> S5: 0°C
+ESTADO: ✔️ Sistema Estable / Monitoreo Regular.
+----------------------------------------------------------
+[REGISTRO - 11/06/2026 09:52:18]
+Piso 1 -> S1: 27°C | S2: 27°C
+Piso 2 -> S3: 11°C | S4: 33°C
+Piso 3 -> S5: 60°C
+ESTADO:  ¡ALERTA DE INCENDIO DETECTADA!
+----------------------------------------------------------

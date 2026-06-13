@@ -1,0 +1,12 @@
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\ProyectoT3\obj\Debug\ProyectoT3.csproj.AssemblyReference.cache
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\ProyectoT3\obj\Debug\ProyectoT3.csproj.CoreCompileInputs.cache
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\ProyectoT3\bin\Debug\ProyectoT3.exe.config
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\ProyectoT3\bin\Debug\ProyectoT3.exe
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\ProyectoT3\bin\Debug\ProyectoT3.pdb
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\ProyectoT3\bin\Debug\Biblioteca.dll
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\ProyectoT3\bin\Debug\Biblioteca.pdb
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\ProyectoT3\obj\Debug\ProyectoT3.csproj.Up2Date
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\ProyectoT3\obj\Debug\ProyectoT3.exe
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\ProyectoT3\obj\Debug\ProyectoT3.pdb
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\ProyectoT3\obj\Debug\Interop.WMPLib.dll
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\ProyectoT3\obj\Debug\ProyectoT3.csproj.ResolveComReference.cache

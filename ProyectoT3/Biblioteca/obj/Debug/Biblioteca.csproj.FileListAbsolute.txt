@@ -1,0 +1,9 @@
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\Biblioteca\obj\Debug\Biblioteca.csproj.AssemblyReference.cache
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\Biblioteca\obj\Debug\Biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\Biblioteca\bin\Debug\Biblioteca.dll
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\Biblioteca\bin\Debug\Biblioteca.pdb
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\Biblioteca\obj\Debug\Biblioteca.dll
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\Biblioteca\obj\Debug\Biblioteca.pdb
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\Biblioteca\obj\Debug\Interop.MediaPlayer.dll
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\Biblioteca\obj\Debug\Interop.WMPLib.dll
+C:\Users\JORGE LUIS\Downloads\ProyectoT3\Biblioteca\obj\Debug\Biblioteca.csproj.ResolveComReference.cache
