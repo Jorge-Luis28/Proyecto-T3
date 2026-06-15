@@ -13,10 +13,18 @@ namespace Biblioteca
             WindowsMediaPlayer player = new WindowsMediaPlayer();
         public void ReproducirAlerta()
         {
-            player.URL = $"alarma.mp3";
+            player.URL = $"alarma2.mp3";
             player.controls.play();
             Thread.Sleep(6000);
             player.controls.stop();
         }
+        public void Bomberos()
+        {
+            player.URL = $"alarma.mp3";
+            player.controls.play();
+            Thread.Sleep(5000);
+            player.controls.stop();
+        }
+        
     }
 }

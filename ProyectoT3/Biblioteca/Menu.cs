@@ -133,7 +133,7 @@ namespace Biblioteca
                                     historial.Historial(sensores);
                                     Console.Clear();
                                     reinicio.ReinicioSensore();
-                                    reinicio.SensoresReiniciar();
+                                    reinicio.LlamarBomberos();
                                     m.Menucito();
                                     break;
                                 case 2:
@@ -145,19 +145,20 @@ namespace Biblioteca
                                     historial.Historial(sensores);
                                     Console.Clear();
                                     reinicio.ReinicioSensore();
-                                    reinicio.SensoresReiniciar2();
+                                    reinicio.LlamarBomberos();
                                     m.Menucito();
                                     break;
                                 case 3:
                                     Console.Clear();
                                     sensores.sensores_temp3();
+                                   
                                     Console.ResetColor();
                                     Console.Clear();
                                     historial.VerHistorialM();
                                     historial.Historial(sensores);
                                     Console.Clear();
                                     reinicio.ReinicioSensore();
-                                    reinicio.SensoresReiniciar3();
+                                    reinicio.LlamarBomberos();
                                     m.Menucito();
                                     break;
                                 case 4:

@@ -122,7 +122,7 @@ namespace Biblioteca
                     if (sensor5 > 57) Console.WriteLine(" -> [Máquinas 2] - Sensor 5: " + sensor5 + "°C");
                     Console.ResetColor();
 
-                    sonidos.ReproducirAlerta();
+                    sonidos.Bomberos();
                     break;
                 }
 
@@ -222,7 +222,7 @@ namespace Biblioteca
                     if (sensor4 > 57) Console.WriteLine(" -> [Máquinas 4] - Sensor 4: " + sensor4 + "°C");
                     Console.ResetColor();
 
-                    sonidos.ReproducirAlerta();
+                    sonidos.Bomberos();
                     break;
                 }
 
@@ -308,7 +308,7 @@ namespace Biblioteca
                     if (sensor3 > 57) Console.WriteLine(" -> [Almacén General] - Sensor 3: " + sensor3 + "°C");
                     Console.ResetColor();
 
-                    sonidos.ReproducirAlerta();
+                    sonidos.Bomberos();
                     break;
                 }
 
@@ -323,9 +323,15 @@ namespace Biblioteca
             Random random = new Random();
             do
             {
-                int sensor3 = random.Next(10, 65); s3 = sensor3; // Piso 3
-                int sensor2 = random.Next(10, 65); s2 = sensor2; // Piso 2
-                int sensor1 = random.Next(10, 65); s1 = sensor1; // Piso 1
+                // Solo el piso seleccionado varía su temperatura; los demás se quedan en 20°C
+                int PISO3 = random.Next(10, 65);
+                int PISO2 = random.Next(10, 65);
+                int PISO1 = random.Next(10, 65);
+
+                // Asignación a las variables globales de la clase
+                s3 = PISO3;
+                s2 = PISO2;
+                s1 = PISO1;
 
                 // ------------------ DIBUJO DEL PLANO TOTALMENTE ALINEADO ------------------
                 Console.ForegroundColor = ConsoleColor.White;
@@ -337,15 +343,15 @@ namespace Biblioteca
 
                 // PISO 3
                 Console.Write("       │      PISO 3          ");
-                if (sensor3 > 57)
+                if (PISO3 > 57)
                 {
                     Console.ForegroundColor = ConsoleColor.Red;
-                    Console.Write("S3: " + sensor3);
+                    Console.Write("S3: " + PISO3);
                 }
                 else
                 {
                     Console.ForegroundColor = ConsoleColor.Green;
-                    Console.Write("S3: " + sensor3);
+                    Console.Write("S3: " + PISO3);
                 }
                 Console.ForegroundColor = ConsoleColor.White;
                 Console.WriteLine("   │");
@@ -356,15 +362,15 @@ namespace Biblioteca
 
                 // PISO 2
                 Console.Write("       │      PISO 2          ");
-                if (sensor2 > 57)
+                if (PISO2 > 57)
                 {
                     Console.ForegroundColor = ConsoleColor.Red;
-                    Console.Write("S2: " + sensor2);
+                    Console.Write("S2: " + PISO2);
                 }
                 else
                 {
                     Console.ForegroundColor = ConsoleColor.Green;
-                    Console.Write("S2: " + sensor2);
+                    Console.Write("S2: " + PISO2);
                 }
                 Console.ForegroundColor = ConsoleColor.White;
                 Console.WriteLine("   │");
@@ -375,15 +381,15 @@ namespace Biblioteca
 
                 // PISO 1
                 Console.Write("       │      PISO 1          ");
-                if (sensor1 > 57)
+                if (PISO1 > 57)
                 {
                     Console.ForegroundColor = ConsoleColor.Red;
-                    Console.Write("S1: " + sensor1);
+                    Console.Write("S1: " + PISO1);
                 }
                 else
                 {
                     Console.ForegroundColor = ConsoleColor.Green;
-                    Console.Write("S1: " + sensor1);
+                    Console.Write("S1: " + PISO1);
                 }
                 Console.ForegroundColor = ConsoleColor.White;
                 Console.WriteLine("   │");
@@ -395,39 +401,16 @@ namespace Biblioteca
                 Console.ResetColor();
 
                 // ------------------ CONDICIÓN DE ALERTA ------------------
-                if (sensor1 > 57)
+                if (PISO1 > 57 || PISO2 > 57 || PISO3 > 57)
                 {
                     Console.ForegroundColor = ConsoleColor.Red;
                     Console.WriteLine("\n ¡ALERTA CRÍTICA: EDIFICIO EN CONATO DE INCENDIO! ");
-                    if (sensor1 > 57) Console.WriteLine(" -> [PISO 1] En situación de riesgo masivo (" + sensor1 + "°C)");
-                    if (sensor2 > 57) Console.WriteLine(" -> [PISO 2] En situación de riesgo masivo (" + sensor2 + "°C)");
-                    if (sensor3 > 57) Console.WriteLine(" -> [PISO 3] En situación de riesgo masivo (" + sensor3 + "°C)");
+                    if (PISO1 > 57) Console.WriteLine(" -> [PISO 1] En situación de riesgo masivo (" + PISO1 + "°C)");
+                    if (PISO2 > 57) Console.WriteLine(" -> [PISO 2] En situación de riesgo masivo (" + PISO2 + "°C)");
+                    if (PISO3 > 57) Console.WriteLine(" -> [PISO 3] En situación de riesgo masivo (" + PISO3 + "°C)");
                     Console.ResetColor();
 
-                    sonidos.ReproducirAlerta();
-                    break;
-                }
-                else if (sensor2 > 57)
-                {
-                    Console.ForegroundColor = ConsoleColor.Red;
-                    Console.WriteLine("\n ¡ALERTA CRÍTICA: EDIFICIO EN CONATO DE INCENDIO! ");
-                    if (sensor1 > 57) Console.WriteLine(" -> [PISO 1] En situación de riesgo masivo (" + sensor1 + "°C)");
-                    if (sensor2 > 57) Console.WriteLine(" -> [PISO 2] En situación de riesgo masivo (" + sensor2 + "°C)");
-                    if (sensor3 > 57) Console.WriteLine(" -> [PISO 3] En situación de riesgo masivo (" + sensor3 + "°C)");
-                    Console.ResetColor();
-
-                    sonidos.ReproducirAlerta();
-                    break;
-                }
-                else if (sensor3 > 57)
-                {
-                    Console.ForegroundColor = ConsoleColor.Red;
-                    Console.WriteLine("\n ¡ALERTA CRÍTICA: EDIFICIO EN CONATO DE INCENDIO! ");
-                    if (sensor1 > 57) Console.WriteLine(" -> [PISO 1] En situación de riesgo masivo (" + sensor1 + "°C)");
-                    if (sensor2 > 57) Console.WriteLine(" -> [PISO 2] En situación de riesgo masivo (" + sensor2 + "°C)");
-                    if (sensor3 > 57) Console.WriteLine(" -> [PISO 3] En situación de riesgo masivo (" + sensor3 + "°C)");
-                    Console.ResetColor();
-
+                    // Regresa al método de sonido original
                     sonidos.ReproducirAlerta();
                     break;
                 }
@@ -436,6 +419,198 @@ namespace Biblioteca
                 Console.Clear();
 
             } while (true);
+        }
+
+        public void alerta_temp()
+        {
+            for (int i = 0; i < 5; i++)
+            {
+                Console.Clear();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("┌─────────────────────────────────────────────┐");
+                Console.Write("|");
+                Console.ForegroundColor = ConsoleColor.Blue;
+                Console.Write("        ¡ALERTA DE TEMPERATURA!              ");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("|");
+                Console.WriteLine("├─────────────────────────────────────────────┤");
+                Console.Write("|");
+                Console.ForegroundColor = ConsoleColor.Blue;
+                Console.Write("   Luces estroboscópicas encendidas ");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("         |");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("\n|");
+                Console.BackgroundColor = ConsoleColor.Yellow;
+                Console.Write("\t\t              ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red; Console.Write("\n|");
+                Console.BackgroundColor = ConsoleColor.Yellow;
+                Console.Write("\t\t              ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("\n|");
+                Console.BackgroundColor = ConsoleColor.Yellow;
+                Console.Write("\t\t              ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red; Console.Write("\n|");
+                Console.BackgroundColor = ConsoleColor.Yellow;
+                Console.Write("\t\t              ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |");
+                Console.WriteLine("\n├─────────────────────────────────────────────┤");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("|");
+                Console.ForegroundColor = ConsoleColor.Blue;
+                Console.Write("           Evacuando personal");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |\n");
+                Console.Write("|");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.DarkYellow;
+                Console.Write("                                             ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("|");
+                Console.WriteLine("└─────────────────────────────────────────────┘");
+                Console.Beep(1500, 250); // Tono alto
+                Console.Beep(1000, 250); // Tono bajo
+                Thread.Sleep(80);
+                //-------------------------------------------------------------------------------
+                Console.Clear();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("┌─────────────────────────────────────────────┐");
+                Console.Write("|");
+                Console.ForegroundColor = ConsoleColor.Blue;
+                Console.Write("        ¡ALERTA DE TEMPERATURA!              ");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("|");
+                Console.WriteLine("├─────────────────────────────────────────────┤");
+                Console.Write("|");
+                Console.ForegroundColor = ConsoleColor.Blue;
+                Console.Write("   Luces estroboscópicas encendidas ");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("         |");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("\n|");
+                Console.BackgroundColor = ConsoleColor.DarkYellow;
+                Console.Write("\t\t              ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red; Console.Write("\n|");
+                Console.BackgroundColor = ConsoleColor.DarkYellow;
+                Console.Write("\t\t              ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("\n|");
+                Console.BackgroundColor = ConsoleColor.DarkYellow;
+                Console.Write("\t\t              ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red; Console.Write("\n|");
+                Console.BackgroundColor = ConsoleColor.DarkYellow;
+                Console.Write("\t\t              ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("\n├─────────────────────────────────────────────┤");
+                Console.Write("|");
+                Console.ForegroundColor = ConsoleColor.Blue;
+                Console.Write("           Evacuando personal");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |\n");
+                Console.Write("|");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.DarkYellow;
+                Console.Write("                                             ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("|");
+                Console.WriteLine("└─────────────────────────────────────────────┘");
+                Console.Beep(1500, 250); // Tono alto
+                Console.Beep(1000, 250); // Tono bajo
+                Thread.Sleep(80);
+                //-------------------------------------------------------------------------------
+                Console.Clear();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("┌─────────────────────────────────────────────┐");
+                Console.Write("|");
+                Console.ForegroundColor = ConsoleColor.Blue;
+                Console.Write("        ¡ALERTA DE TEMPERATURA!              ");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("|");
+                Console.WriteLine("├─────────────────────────────────────────────┤");
+                Console.Write("|");
+                Console.ForegroundColor = ConsoleColor.Blue;
+                Console.Write("   Luces estroboscópicas encendidas ");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("         |");
+                Console.Write("\n|");
+                Console.BackgroundColor = ConsoleColor.Red;
+                Console.Write("\t\t              ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("\n|");
+                Console.BackgroundColor = ConsoleColor.Red;
+                Console.Write("\t\t              ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("\n|");
+                Console.BackgroundColor = ConsoleColor.Red;
+                Console.Write("\t\t              ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red; Console.Write("\n|");
+                Console.BackgroundColor = ConsoleColor.Red;
+                Console.Write("\t\t              ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |");
+                Console.WriteLine("\n├─────────────────────────────────────────────┤");
+                Console.Write("|");
+                Console.ForegroundColor = ConsoleColor.Blue;
+                Console.Write("           Evacuando personal");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write("                |\n");
+                Console.Write("|");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.DarkYellow;
+                Console.Write("                                             ");
+                Console.ResetColor();
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("|");
+                Console.WriteLine("└─────────────────────────────────────────────┘");
+                Console.Beep(1500, 250); // Tono alto
+                Console.Beep(1000, 250); // Tono bajo
+                Thread.Sleep(80);
+            }
         }
     }
 }
